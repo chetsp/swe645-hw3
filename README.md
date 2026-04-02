@@ -29,6 +29,10 @@ This is a full stack Student Survey application that allows prospective students
 
 ---
 
+## Architecture
+
+<img width="1331" height="931" alt="image" src="https://github.com/user-attachments/assets/18f22286-2422-4600-93a2-1e065d05f6f3" />
+
 ## Project Structure
 
 ```
