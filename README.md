@@ -120,7 +120,7 @@ Both images are built for `linux/amd64` platform.
 
 ### Production (AWS EC2)
 - Ubuntu 22.04 LTS
-- t2.medium (2 vCPU, 4GB RAM)
+- t2.large (2 vCPU, 4GB RAM)
 - Docker
 - k3s (Kubernetes)
 - Helm 3
