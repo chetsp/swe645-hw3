@@ -1,4 +1,3 @@
-# SWE 645 - Homework 3
 ## Full Stack Student Survey Application
 
 **Student Name:** Chetana Patel  
