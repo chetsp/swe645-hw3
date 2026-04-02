@@ -1,0 +1,22 @@
+frontend:
+  image: chetsp2613/swe645-frontend:latest
+  replicas: 1
+  port: 80
+  serviceType: NodePort
+  nodePort: 30258
+
+backend:
+  image: chetsp2613/swe645-backend:latest
+  replicas: 1
+  port: 8000
+  serviceType: NodePort
+  nodePort: 30898
+
+
+db:
+  host: 172.31.42.40
+  port: "3306"
+  name: surveysdb
+  user: surveyuser
+  password: Survey123
+externalIP: 34.199.182.179
