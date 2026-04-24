@@ -1,7 +1,6 @@
 ## Full Stack Student Survey Application
 
 **Student Name:** Chetana Patel  
-**Course:** SWE 645 - Software Engineering for the Web  
 **Application URL:** http://34.199.182.179:30258  
 **Backend API URL:** http://34.199.182.179:30898  
 **Swagger UI:** http://34.199.182.179:30898/docs  
